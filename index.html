@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — İKM Çalışma Takvimi</title>
+<meta name="description" content="İKM Çalışma Takvimi mobil uygulamasının gizlilik politikası. Veriler yalnızca cihazda tutulur, üyelik yoktur, kişisel veri toplanmaz.">
+<style>
+  :root {
+    --lacivert: #062C51;
+    --lacivert-acik: #1B4F8A;
+    --zemin: #F8F9FF;
+    --yuzey: #FFFFFF;
+    --yuzey-mavi: #EFF4FF;
+    --kenarlik: #D3DAE4;
+    --metin: #0F1F35;
+    --metin-ikincil: #41536B;
+    --metin-solgun: #6B7789;
+    --turuncu: #F28000;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--zemin);
+    color: var(--metin);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                 "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+  }
+
+  .ust {
+    background: var(--lacivert);
+    color: #fff;
+    padding: 2.5rem 1.25rem 2rem;
+  }
+
+  .kap {
+    max-width: 44rem;
+    margin: 0 auto;
+  }
+
+  .ust h1 {
+    margin: 0 0 .4rem;
+    font-size: 1.7rem;
+    line-height: 1.25;
+    letter-spacing: .2px;
+  }
+
+  .ust .uygulama {
+    margin: 0 0 1rem;
+    font-size: .95rem;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #9FC4EA;
+    font-weight: 600;
+  }
+
+  .ust .tarih {
+    margin: 0;
+    font-size: .95rem;
+    color: #CFE0F5;
+  }
+
+  main {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 3rem;
+  }
+
+  .ozet {
+    background: var(--yuzey);
+    border: 1px solid var(--kenarlik);
+    border-left: 4px solid var(--turuncu);
+    border-radius: 12px;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 2.25rem;
+  }
+
+  .ozet p { margin: 0 0 .6rem; }
+  .ozet p:last-child { margin-bottom: 0; }
+
+  h2 {
+    font-size: 1.2rem;
+    margin: 2.25rem 0 .6rem;
+    color: var(--lacivert);
+    line-height: 1.3;
+  }
+
+  h2:first-of-type { margin-top: 0; }
+
+  h3 {
+    font-size: 1rem;
+    margin: 1.5rem 0 .4rem;
+    color: var(--metin);
+  }
+
+  p { margin: 0 0 .9rem; }
+
+  ul { margin: 0 0 .9rem; padding-left: 1.3rem; }
+  li { margin-bottom: .4rem; }
+
+  a {
+    color: var(--lacivert-acik);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+    overflow-wrap: break-word;
+  }
+
+  a:hover { color: var(--lacivert); }
+
+  strong { font-weight: 650; }
+
+  .kutu {
+    background: var(--yuzey-mavi);
+    border: 1px solid var(--kenarlik);
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    margin: 1.25rem 0;
+  }
+
+  .kutu p:last-child { margin-bottom: 0; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0 1.25rem;
+    font-size: .95rem;
+  }
+
+  .tablo-sarmal { overflow-x: auto; }
+
+  th, td {
+    text-align: left;
+    padding: .6rem .7rem;
+    border-bottom: 1px solid var(--kenarlik);
+    vertical-align: top;
+  }
+
+  th {
+    background: var(--yuzey-mavi);
+    color: var(--lacivert);
+    font-weight: 650;
+    white-space: nowrap;
+  }
+
+  footer {
+    border-top: 1px solid var(--kenarlik);
+    margin-top: 2.5rem;
+    padding-top: 1.25rem;
+    font-size: .9rem;
+    color: var(--metin-solgun);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --zemin: #0B1624;
+      --yuzey: #122033;
+      --yuzey-mavi: #16283F;
+      --kenarlik: #24384F;
+      --metin: #E8EEF7;
+      --metin-ikincil: #B4C4D8;
+      --metin-solgun: #8CA0B8;
+      --lacivert: #0A3A69;
+      --lacivert-acik: #8FBEEA;
+    }
+    h2 { color: #9FC4EA; }
+    th { color: #9FC4EA; }
+  }
+
+  @media (max-width: 480px) {
+    body { font-size: 16px; }
+    .ust h1 { font-size: 1.45rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="ust">
+  <div class="kap">
+    <p class="uygulama">İKM Çalışma Takvimi</p>
+    <h1>Gizlilik Politikası</h1>
+    <p class="tarih">Son güncelleme: 31 Ağustos 2026</p>
+  </div>
+</header>
+
+<main>
+
+  <div class="ozet">
+    <p><strong>Kısaca:</strong> Bu uygulama sizden hiçbir kişisel bilgi istemez ve
+    toplamaz. Üyelik yoktur, hesap açmazsınız. Girdiğiniz vardiya ve izin bilgileri
+    <strong>yalnızca telefonunuzda</strong> durur; bize ya da başka bir sunucuya
+    gönderilmez.</p>
+    <p>Tek istisna reklamlardır: reklamları Google AdMob gösterir ve Google bu
+    gösterim için cihazınızın reklam kimliğini işler. Ayrıntısı aşağıda.</p>
+  </div>
+
+  <h2>1. Bu politika kimin için</h2>
+  <p>Bu politika, Google Play'de <strong>İKM Çalışma Takvimi</strong> adıyla yayınlanan
+  Android uygulaması için geçerlidir. Uygulama, infaz ve koruma memurlarının vardiyalı
+  çalışmadan doğan fazla çalışma saatlerini ve izin hakkını takip etmesi için
+  yapılmıştır.</p>
+  <p>Uygulama bağımsız bir geliştirici tarafından geliştirilmektedir. Bu politikayla
+  ilgili her konuda iletişim adresi:
+  <a href="mailto:ikmdestek@gmail.com">ikmdestek@gmail.com</a></p>
+
+  <h2>2. Toplamadığımız veriler</h2>
+  <p>Uygulama şunları <strong>istemez, toplamaz ve saklamaz</strong>:</p>
+  <ul>
+    <li>Ad, soyad, sicil numarası, kurum bilgisi</li>
+    <li>E-posta adresi, telefon numarası</li>
+    <li>Konum bilgisi</li>
+    <li>Rehber, kişiler, kamera, mikrofon, fotoğraf erişimi</li>
+    <li>Kullanım analitiği, çökme raporu veya izleme (uygulamada analitik yazılım yoktur)</li>
+  </ul>
+  <p>Uygulamada üyelik, giriş ekranı veya hesap kavramı yoktur. Sizi tanımlayan
+  bir kimlik oluşturulmaz.</p>
+
+  <h2>3. Telefonunuzda saklanan veriler</h2>
+  <p>Girdiğiniz bilgiler telefonunuzun içindeki bir veritabanında (SQLite) tutulur.
+  Saklananlar şunlardır:</p>
+
+  <div class="tablo-sarmal">
+    <table>
+      <thead>
+        <tr><th>Ne saklanıyor</th><th>Ne işe yarıyor</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Vardiya döngünüzün başlangıç tarihi ve o tarihteki konumunuz</td>
+          <td>Takvimin geçmişe ve geleceğe otomatik doldurulması</td>
+        </tr>
+        <tr>
+          <td>Elle değiştirdiğiniz günler (gündüz, gece, istirahat, yıllık izin, rapor,
+          fazla çalışma izni)</td>
+          <td>Otomatik döngüden sapan günlerin hesaba doğru girmesi</td>
+        </tr>
+        <tr>
+          <td>O günlere yazdığınız kısa notlar</td>
+          <td>Yalnızca sizin kaydınız; hesaba girmez</td>
+        </tr>
+        <tr>
+          <td>Geçiş reklamı gösterim sayacı (ay ve adet)</td>
+          <td>Ayda en fazla 5 gösterim sınırının cihazda denetlenmesi</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Bu veriler:</p>
+  <ul>
+    <li>Cihazınızdan <strong>çıkmaz</strong>,</li>
+    <li>Geliştiriciye veya üçüncü taraflara <strong>gönderilmez</strong>,</li>
+    <li>Uygulamayı sildiğinizde telefonunuzdan <strong>silinir</strong>.</li>
+  </ul>
+
+  <div class="kutu">
+    <p><strong>Not alanı hakkında:</strong> Günlere yazdığınız notların içeriğini biz
+    görmeyiz. Yine de bu alanlara kişisel veya hassas bilgi yazmamanızı öneririz;
+    telefonunuza erişen biri notları okuyabilir.</p>
+  </div>
+
+  <h2>4. Yedek dosyaları</h2>
+  <p>Ayarlar ekranındaki <strong>Yedek al</strong> ile çizelgenizi bir JSON dosyasına
+  aktarabilirsiniz. Bu dosyayı nereye göndereceğinize <strong>siz</strong> karar
+  verirsiniz (e-posta, bulut depolama, mesajlaşma uygulaması vb.).</p>
+  <p>Uygulama bu dosyayı kendiliğinden hiçbir yere yüklemez, bir kopyasını saklamaz ve
+  içeriğini okumak üzere hiçbir yere göndermez. Yedeği paylaştığınız hizmetin gizlilik
+  koşulları o hizmete aittir.</p>
+
+  <h2>5. Reklamlar ve Google AdMob</h2>
+  <p>Uygulama ücretsizdir ve tek gelir kaynağı reklamdır. Reklamlar
+  <strong>Google AdMob</strong> tarafından gösterilir:</p>
+  <ul>
+    <li>Takvim, Özet, Bilgi ve Ayarlar ekranlarının altında banner reklam,</li>
+    <li>Geçmiş bir ayın hesap dökümünü kapattığınızda, <strong>ayda en fazla 5 kez</strong>
+    olmak üzere tam ekran (geçiş) reklamı.</li>
+  </ul>
+  <p>Reklam gösterimi ve ölçümü için Google, cihazınıza ait şu bilgileri işleyebilir:</p>
+  <ul>
+    <li><strong>Reklam kimliği</strong> (Android Advertising ID) — uygulama bu izni
+    (<code>com.google.android.gms.permission.AD_ID</code>) AdMob kütüphanesi üzerinden
+    bildirir,</li>
+    <li>IP adresi ve yaklaşık (ülke/şehir düzeyinde) konum,</li>
+    <li>Cihaz ve işletim sistemi bilgileri,</li>
+    <li>Reklam gösterim ve tıklama bilgileri.</li>
+  </ul>
+  <p>Bu işlemenin sorumlusu Google'dır ve Google'ın kendi politikalarına tabidir:</p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy" rel="noopener">Google Gizlilik Politikası</a></li>
+    <li><a href="https://policies.google.com/technologies/ads" rel="noopener">Google Reklam Teknolojileri</a></li>
+    <li><a href="https://support.google.com/admob/answer/6128543" rel="noopener">AdMob ve veri kullanımı</a></li>
+  </ul>
+
+  <h3>Reklam kimliğinizi sıfırlama veya kapatma</h3>
+  <p>Android'de <strong>Ayarlar → Gizlilik → Reklamlar</strong> (cihaza göre
+  <strong>Ayarlar → Google → Reklamlar</strong>) yolundan reklam kimliğinizi
+  sıfırlayabilir veya tamamen silebilirsiniz. Reklam kimliğini sildiğinizde reklamlar
+  görünmeye devam eder ancak kişiselleştirilmez.</p>
+
+  <h2>6. İnternet kullanımı ve izinler</h2>
+  <p>Uygulama <strong>reklam dışında internet kullanmaz</strong>. İnternet bağlantısı
+  olmadan takvim, hesaplama, özet ve yedekleme özelliklerinin tamamı çalışır.</p>
+  <p>Uygulamanın bildirdiği izinler ve sebepleri:</p>
+
+  <div class="tablo-sarmal">
+    <table>
+      <thead>
+        <tr><th>İzin</th><th>Neden</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>İnternet, ağ durumu</td><td>Reklamların yüklenmesi</td></tr>
+        <tr><td>Reklam kimliği (AD_ID)</td><td>AdMob'un reklam gösterimi ve ölçümü</td></tr>
+        <tr><td>Titreşim</td><td>Arayüz geri bildirimi</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Uygulama <strong>kamera, konum, mikrofon, kişiler, rehber, çağrı kaydı veya SMS</strong>
+  izni istemez.</p>
+
+  <h2>7. Çocuklar</h2>
+  <p>Uygulama çocuklara yönelik değildir. Hedef kullanıcı, meslek gereği vardiyalı çalışan
+  yetişkinlerdir. Bilerek 13 yaşın altındaki kişilerden veri toplamayız — zaten hiç
+  kimseden veri toplamıyoruz.</p>
+
+  <h2>8. KVKK kapsamındaki haklarınız</h2>
+  <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK), kişisel verisi işlenen
+  kişilere verilerine erişme, düzeltilmesini ve silinmesini isteme gibi haklar tanır
+  (Madde 11).</p>
+  <p>Bu uygulama tarafında durum şudur: uygulama geliştiricisi olarak
+  <strong>elimizde size ait hiçbir veri bulunmamaktadır</strong>. Girdiğiniz her şey
+  kendi cihazınızdadır. Bu nedenle:</p>
+  <ul>
+    <li><strong>Erişim:</strong> Verileriniz zaten uygulamanın içinde, size açıktır.</li>
+    <li><strong>Silme:</strong> Uygulamayı kaldırmanız ya da cihaz ayarlarından uygulama
+    verilerini temizlemeniz tüm kayıtları siler. Bizden silme talebinde bulunmanıza
+    gerek yoktur, silebileceğimiz bir kopya yoktur.</li>
+    <li><strong>Taşınabilirlik:</strong> "Yedek al" ile verilerinizi makine tarafından
+    okunabilir bir JSON dosyası olarak dışa aktarabilirsiniz.</li>
+  </ul>
+  <p>Reklam gösterimi kapsamında Google tarafından işlenen veriler için veri sorumlusu
+  Google'dır; bu verilere ilişkin talepleriniz için yukarıdaki Google bağlantılarına
+  başvurmanız gerekir.</p>
+  <p>Yine de sorularınız için bize yazabilirsiniz:
+  <a href="mailto:ikmdestek@gmail.com">ikmdestek@gmail.com</a></p>
+
+  <h2>9. Google Play Veri Güvenliği beyanı</h2>
+  <p>Google Play'deki <strong>Veri güvenliği</strong> bölümünde beyan ettiğimiz bilgiler
+  bu politikayla birebir uyumludur:</p>
+  <ul>
+    <li>Uygulama <strong>hiçbir kullanıcı verisi toplamaz veya paylaşmaz</strong>;
+    girilen veriler cihazda kalır.</li>
+    <li>Üçüncü taraf reklam ağı (Google AdMob) tarafından <strong>reklam kimliği ve
+    yaklaşık cihaz bilgileri</strong> reklam amacıyla toplanır ve paylaşılır.</li>
+    <li>Veriler <strong>aktarım sırasında şifrelenir</strong> (reklam istekleri HTTPS
+    üzerindendir).</li>
+    <li>Uygulamanın topladığı bir veri olmadığı için silme talebi mekanizması yoktur;
+    uygulamanın kaldırılması tüm yerel veriyi siler.</li>
+  </ul>
+
+  <h2>10. Bağımsızlık beyanı</h2>
+  <div class="kutu">
+    <p>Bu uygulama bağımsız bir hesaplama aracıdır; <strong>Adalet Bakanlığı veya
+    herhangi bir resmi kurumla ilişkisi yoktur</strong>, bu kurumlar tarafından
+    onaylanmamış ve desteklenmemiştir. Hesaplamalar bilgilendirme amaçlıdır ve
+    tahminidir; resmi kayıt kurumunuzdaki personel birimidir.</p>
+  </div>
+
+  <h2>11. Değişiklikler</h2>
+  <p>Bu politika değişirse sayfanın üstündeki <strong>"Son güncelleme"</strong> tarihi
+  yenilenir. Uygulamanın veri işleme biçiminde esaslı bir değişiklik olursa değişiklik
+  uygulama içinde de duyurulur.</p>
+
+  <h2>12. İletişim</h2>
+  <p>Gizlilikle ilgili soru, talep ve şikâyetleriniz için:
+  <a href="mailto:ikmdestek@gmail.com">ikmdestek@gmail.com</a></p>
+
+  <footer>
+    <p>İKM Çalışma Takvimi — bağımsız bir hesaplama aracıdır.<br>
+    Son güncelleme: 31 Ağustos 2026</p>
+  </footer>
+
+</main>
+
+</body>
+</html>
